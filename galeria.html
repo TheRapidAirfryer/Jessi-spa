@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Jessi Spa</title>
+  <meta name="description" content="Fotos de nuestras clientas y resultados de los tratamientos de Jessi Spa.">
+  <meta name="theme-color" content="#0f0c0a">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/main-DYk7WTY3.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-B5SgJlzu.css">
+</head>
+<body data-pagina="galeria">
+  <main>
+    <section class="cabecera" data-fondo="portada">
+      <div class="container" data-divisor>
+        <span class="kicker">Galería</span>
+        <h1>Nuestras <em class="oro">clientas</em></h1>
+        <p>Momentos, resultados y sonrisas de quienes nos visitan. Toca una foto para verla en grande.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar fotos"></div>
+      <div class="rejilla" id="rejilla"></div>
+    </section>
+
+    <div class="section"></div>
+    <section class="cta aparecer" data-fondo="vela">
+      <div class="container">
+        <span class="kicker">Tu experiencia</span>
+        <h2>¿Ya nos <em class="oro">visitaste</em>?</h2>
+        <p>Nos encantaría ver tus resultados. Envíanos tu foto por WhatsApp y con tu permiso la compartimos aquí.</p>
+        <a href="#" class="btn btn--oro js-whatsapp" data-mensaje="Hola Jessi Spa, quiero compartir mi experiencia.">Enviar mi foto</a>
+      </div>
+    </section>
+
+    <dialog class="visor" id="visor" aria-label="Foto ampliada">
+      <div class="visor__media"></div>
+      <p class="visor__texto"></p>
+      <button class="visor__cerrar" aria-label="Cerrar"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <button class="visor__ant" aria-label="Foto anterior"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button class="visor__sig" aria-label="Foto siguiente"><svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </dialog>
+  </main>
+</body>
+</html>
