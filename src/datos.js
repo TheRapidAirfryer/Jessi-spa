@@ -13,6 +13,17 @@ export const SPA = {
   facebook: null,
 };
 
+// Fotos de muestra (Unsplash, uso libre). Cámbialas por fotos reales del spa cuando las tengas:
+// guarda la foto en public/fotos/ y usa su ruta, por ejemplo '/fotos/facial.jpg'.
+export const unsplash = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?w=${w}&q=75&auto=format&fit=crop`;
+export const FOTOS = {
+  portada: unsplash('1598901986949-f593ff2a31a6', 2000),
+  ambiente: unsplash('1696841212541-449ca29397cc', 1000),
+  vela: unsplash('1772915022472-ffc1df2d6051', 1800),
+  piedras: unsplash('1600334089648-b0d9d3028eb2', 1800),
+  velas: unsplash('1620733723572-11c53f73a416', 1800),
+};
+
 // Categorías para filtrar servicios y galería
 export const CATEGORIAS = [
   { id: 'facial', nombre: 'Faciales' },
@@ -24,6 +35,7 @@ export const CATEGORIAS = [
 export const SERVICIOS = [
   {
     id: 'limpieza-facial',
+    imagen: unsplash('1552693673-1bf958298935', 900),
     nombre: 'Limpieza facial profunda',
     categoria: 'facial',
     icono: 'gota',
@@ -36,6 +48,7 @@ export const SERVICIOS = [
   },
   {
     id: 'exfoliacion-corporal',
+    imagen: unsplash('1544161515-4ab6ce6db874', 900),
     nombre: 'Exfoliación corporal',
     categoria: 'corporal',
     icono: 'hoja',
@@ -48,6 +61,7 @@ export const SERVICIOS = [
   },
   {
     id: 'masajes',
+    imagen: unsplash('1639162906614-0603b0ae95fd', 900),
     nombre: 'Masajes relajantes y reductores',
     categoria: 'corporal',
     icono: 'manos',
@@ -60,6 +74,7 @@ export const SERVICIOS = [
   },
   {
     id: 'sueroterapia',
+    imagen: unsplash('1515377905703-c4788e51af15', 900),
     nombre: 'Sueroterapia Glutation IV',
     categoria: 'bienestar',
     icono: 'suero',
@@ -72,6 +87,7 @@ export const SERVICIOS = [
   },
   {
     id: 'cupping',
+    imagen: unsplash('1600334089648-b0d9d3028eb2', 900),
     nombre: 'Ventosaterapia / Cupping',
     categoria: 'bienestar',
     icono: 'ventosa',
@@ -84,6 +100,7 @@ export const SERVICIOS = [
   },
   {
     id: 'drenaje-linfatico',
+    imagen: unsplash('1757689314932-bec6e9c39e51', 900),
     nombre: 'Drenaje linfático',
     categoria: 'corporal',
     icono: 'ondas',
@@ -96,6 +113,7 @@ export const SERVICIOS = [
   },
   {
     id: 'anti-edad',
+    imagen: unsplash('1570172619644-dfd03ed5d881', 900),
     nombre: 'Tratamientos anti-edad',
     categoria: 'facial',
     icono: 'brillo',
@@ -108,20 +126,70 @@ export const SERVICIOS = [
   },
 ];
 
-// Galería: fotos de clientas.
+// Galería: fotos de clientas (ahora con fotos de muestra hasta tener las reales).
 // Para agregar una foto real: guárdala en public/galeria/ y pon su ruta en "foto", por ejemplo '/galeria/facial-1.jpg'.
-// Mientras "foto" sea null se muestra un marcador elegante.
+// Por ahora son fotos de muestra. Si "foto" es null se muestra un marcador.
 export const GALERIA = [
-  { foto: null, servicio: 'limpieza-facial', texto: 'Limpieza facial profunda', alto: 'alto' },
-  { foto: null, servicio: 'masajes', texto: 'Masaje relajante' },
-  { foto: null, servicio: 'sueroterapia', texto: 'Sueroterapia Glutation IV' },
-  { foto: null, servicio: 'exfoliacion-corporal', texto: 'Exfoliación corporal' },
-  { foto: null, servicio: 'anti-edad', texto: 'Tratamiento anti-edad', alto: 'alto' },
-  { foto: null, servicio: 'cupping', texto: 'Ventosaterapia' },
-  { foto: null, servicio: 'drenaje-linfatico', texto: 'Drenaje linfático', alto: 'alto' },
-  { foto: null, servicio: 'limpieza-facial', texto: 'Antes y después: facial' },
-  { foto: null, servicio: 'masajes', texto: 'Masaje reductor' },
-  { foto: null, servicio: 'anti-edad', texto: 'Antes y después: anti-edad' },
-  { foto: null, servicio: 'exfoliacion-corporal', texto: 'Piel renovada' },
-  { foto: null, servicio: 'cupping', texto: 'Sesión de cupping', alto: 'alto' },
+  { foto: unsplash('1570172619644-dfd03ed5d881', 900), servicio: 'limpieza-facial', texto: 'Limpieza facial profunda', alto: 'alto' },
+  { foto: unsplash('1639162906614-0603b0ae95fd', 900), servicio: 'masajes', texto: 'Masaje relajante' },
+  { foto: unsplash('1515377905703-c4788e51af15', 900), servicio: 'sueroterapia', texto: 'Sueroterapia Glutation IV' },
+  { foto: unsplash('1544161515-4ab6ce6db874', 900), servicio: 'exfoliacion-corporal', texto: 'Exfoliación corporal' },
+  { foto: unsplash('1761718209835-c8586b7dcac0', 900), servicio: 'anti-edad', texto: 'Tratamiento anti-edad', alto: 'alto' },
+  { foto: unsplash('1696841212541-449ca29397cc', 900), servicio: 'cupping', texto: 'Ventosaterapia' },
+  { foto: unsplash('1757689314932-bec6e9c39e51', 900), servicio: 'drenaje-linfatico', texto: 'Drenaje linfático', alto: 'alto' },
+  { foto: unsplash('1616394584738-fc6e612e71b9', 900), servicio: 'limpieza-facial', texto: 'Antes y después: facial' },
+  { foto: unsplash('1741522509438-a120c0bb5e88', 900), servicio: 'masajes', texto: 'Masaje reductor' },
+  { foto: unsplash('1552693673-1bf958298935', 900), servicio: 'anti-edad', texto: 'Antes y después: anti-edad' },
+  { foto: unsplash('1600334089648-b0d9d3028eb2', 900), servicio: 'exfoliacion-corporal', texto: 'Piel renovada' },
+  { foto: unsplash('1598901986949-f593ff2a31a6', 900), servicio: 'cupping', texto: 'Sesión de cupping', alto: 'alto' },
+];
+
+// Productos de ejemplo. imagen en null = se muestra un ícono.
+// Para poner la foto real: guárdala en public/productos/ y pon la ruta, por ejemplo '/productos/crema-cartone.webp'.
+export const PRODUCTOS = [
+  {
+    id: 'crema-cartone',
+    nombre: 'Crema Cartoné',
+    tipo: 'Cuidado facial',
+    icono: 'tarro',
+    resumen: 'Crema hidratante para una piel suave, nutrida y luminosa todos los días.',
+    precio: null,
+    imagen: null,
+  },
+  {
+    id: 'kit-arroz',
+    nombre: 'Kit de arroz',
+    tipo: 'Kit facial',
+    icono: 'kit',
+    resumen: 'Rutina completa a base de arroz que ayuda a aclarar, unificar el tono y dar brillo natural.',
+    precio: null,
+    imagen: null,
+  },
+  {
+    id: 'control-acne',
+    nombre: 'Control de acné',
+    tipo: 'Tratamiento facial',
+    icono: 'gotero',
+    resumen: 'Ayuda a controlar granitos, grasa y marcas para una piel más limpia y uniforme.',
+    precio: null,
+    imagen: null,
+  },
+  {
+    id: 'exfoliante-corporal',
+    nombre: 'Exfoliante corporal',
+    tipo: 'Cuidado corporal',
+    icono: 'frasco',
+    resumen: 'Elimina células muertas y deja la piel del cuerpo suave como seda.',
+    precio: null,
+    imagen: null,
+  },
+  {
+    id: 'exfoliante-facial',
+    nombre: 'Exfoliante facial',
+    tipo: 'Cuidado facial',
+    icono: 'tubo',
+    resumen: 'Exfoliación suave que limpia los poros y renueva la piel del rostro.',
+    precio: null,
+    imagen: null,
+  },
 ];
